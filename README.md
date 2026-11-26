@@ -2,7 +2,7 @@
 
 
 <h1 align="center">I'm Badr Elsayed</h1>
-<h2 align="center">Technical Support | Front-End Developer | ASP.NET Learner </h2>
+<h2 align="center">IT Support Engineer | Full-Stack Developer </h2>
 
 <br clear="both">
 
