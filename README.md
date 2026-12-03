@@ -24,7 +24,7 @@
 
 ###
 
-<p align="left">📚 I'm currently learning Full Stack Development<br>   - 🚀 Front-End: ECMAScript (JavaScript) & React  <br>   - ⚙️ Back-End (upcoming): ASP.NET <br>🎯 Goals:  <br>   - 🌟 Become a professional Front-End Developer <br>   - 💡 Work on innovative and user-centric projects <br>   - 🤝 Collaborate with talented teams to grow and share knowledge<br>🎲 Fun fact: I once fixed a bug by taking a nap first 😅</p>
+<p align="left">📚 I'm currently learning Full Stack Development<br>   - 🚀 Front-End: ECMAScript (JavaScript) & React  <br>   - ⚙️ Back-End: ASP.NET,  (upcoming) Python <br>🎯 Goals:  <br>   - 🌟 Become a professional Front-End Developer <br>   - 💡 Work on innovative and user-centric projects <br>   - 🤝 Collaborate with talented teams to grow and share knowledge<br>🎲 Fun fact: I once fixed a bug by taking a nap first 😅</p>
 
 ##
 
